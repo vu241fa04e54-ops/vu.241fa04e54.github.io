@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student portfolio showcasing programming skills, academic work, and learning interests.">
+  <title>My Portfolio | Student Developer</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #121a2e;
+      --text: #edf2ff;
+      --muted: #aab5cc;
+      --accent: #7c9cff;
+      --accent2: #6ee7c2;
+      --line: rgba(255,255,255,.11);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: radial-gradient(circle at top right, #1c2b50 0, var(--bg) 42%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1080px, 90%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11,16,32,.88); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .logo { font-weight: 800; letter-spacing: .5px; color: var(--accent2); }
+    .nav-links { display: flex; gap: 22px; list-style: none; flex-wrap: wrap; }
+    .nav-links a { color: var(--muted); font-size: .94rem; }
+    .nav-links a:hover { color: var(--text); }
+    .hero { padding: 100px 0 80px; display: grid; grid-template-columns: 1.4fr .8fr; gap: 45px; align-items: center; }
+    .eyebrow { color: var(--accent2); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: .78rem; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: 1.08; margin: 16px 0; }
+    h1 span { color: var(--accent); }
+    .intro { max-width: 650px; color: var(--muted); font-size: 1.08rem; }
+    .actions { display: flex; gap: 14px; margin-top: 28px; flex-wrap: wrap; }
+    .btn { padding: 11px 18px; border-radius: 9px; font-weight: 700; display: inline-block; border: 1px solid var(--line); }
+    .primary { background: var(--accent); color: #081126; border-color: var(--accent); }
+    .secondary:hover { border-color: var(--accent2); }
+    .profile-card {
+      background: linear-gradient(145deg, rgba(124,156,255,.18), rgba(110,231,194,.07));
+      border: 1px solid var(--line); border-radius: 22px; padding: 30px; text-align: center;
+      box-shadow: 0 20px 60px rgba(0,0,0,.22);
+    }
+    .avatar {
+      width: 112px; height: 112px; margin: 0 auto 18px; border-radius: 50%;
+      display: grid; place-items: center; font-size: 2.6rem; font-weight: 800;
+      color: #081126; background: linear-gradient(135deg, var(--accent), var(--accent2));
+    }
+    .profile-card p { color: var(--muted); }
+    section { padding: 66px 0; }
+    .section-title { font-size: 2rem; margin-bottom: 10px; }
+    .section-subtitle { color: var(--muted); margin-bottom: 28px; }
+    .about-box, .card, .contact-box {
+      background: rgba(18,26,46,.82); border: 1px solid var(--line); border-radius: 16px; padding: 24px;
+    }
+    .about-box p { color: var(--muted); }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card h3 { margin-bottom: 9px; color: var(--accent2); }
+    .card p { color: var(--muted); font-size: .96rem; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 10px; }
+    .tag { background: rgba(124,156,255,.12); border: 1px solid rgba(124,156,255,.25); color: #dce5ff; padding: 8px 13px; border-radius: 30px; font-size: .9rem; }
+    .project-label { display: inline-block; margin-bottom: 10px; font-size: .75rem; color: var(--accent2); text-transform: uppercase; letter-spacing: 1px; }
+    .contact-box { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .contact-box p { color: var(--muted); }
+    footer { border-top: 1px solid var(--line); padding: 24px 0; color: var(--muted); text-align: center; font-size: .9rem; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; padding-top: 70px; }
+      .profile-card { max-width: 420px; }
+      .grid { grid-template-columns: 1fr; }
+      nav { padding: 14px 0; align-items: flex-start; flex-direction: column; }
+      .nav-links { gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="logo" href="#home">MY PORTFOLIO</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Academic Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container hero" id="home">
+      <div>
+        <p class="eyebrow">B.Tech Student · Aspiring Developer</p>
+        <h1>Hello, I'm <span>Your Name</span>.</h1>
+        <p class="intro">
+          I am a technology student building my foundations in programming,
+          web development, data analytics, and computer science. I enjoy learning
+          by practising concepts and creating small academic projects.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">View My Work</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="avatar">YN</div>
+        <h2>Student Developer</h2>
+        <p>Learning · Practising · Building</p>
+      </aside>
+    </div>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">A little introduction</p>
+        <div class="about-box">
+          <p>
+            I am a B.Tech student interested in software development and computer
+            science. I have been learning programming fundamentals and exploring
+            areas such as Python, C, JavaScript, HTML, data analytics, machine
+            learning, databases, and computer networks. My goal is to strengthen
+            my problem-solving skills and apply what I learn through practical work.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills & Learning Areas</h2>
+        <p class="section-subtitle">Technologies and subjects I have practised</p>
+        <div class="tag-list">
+          <span class="tag">Python</span>
+          <span class="tag">C Programming</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">Node.js / Express.js</span>
+          <span class="tag">Angular Fundamentals</span>
+          <span class="tag">Pandas & NumPy</span>
+          <span class="tag">Data Analytics</span>
+          <span class="tag">Machine Learning Fundamentals</span>
+          <span class="tag">DBMS & SQL</span>
+          <span class="tag">Computer Networks</span>
+          <span class="tag">Problem Solving</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Academic Work & Practice</h2>
+        <p class="section-subtitle">Coursework and practical topics explored</p>
+        <div class="grid">
+          <article class="card">
+            <span class="project-label">Data Analytics</span>
+            <h3>Retail Data Cleaning</h3>
+            <p>Practised working with tabular data using Python, Pandas, and NumPy, including handling missing values, duplicates, and basic data preparation.</p>
+          </article>
+          <article class="card">
+            <span class="project-label">Web Development</span>
+            <h3>Todo REST API</h3>
+            <p>Explored the structure of a RESTful Todo API using Node.js and Express.js, including create, read, update, and delete operations.</p>
+          </article>
+          <article class="card">
+            <span class="project-label">Computer Networks</span>
+            <h3>Networking Practicals</h3>
+            <p>Studied router configuration, NAT, packet switching, and network delay concepts as part of computer networking coursework.</p>
+          </article>
+          <article class="card">
+            <span class="project-label">Machine Learning</span>
+            <h3>ML Concepts & Practice</h3>
+            <p>Learning core concepts including KNN, decision trees, Naive Bayes, ensemble learning, Random Forest, and basic neural networks.</p>
+          </article>
+          <article class="card">
+            <span class="project-label">Programming</span>
+            <h3>Programming Exercises</h3>
+            <p>Practised beginner programming problems in C and Python, focusing on loops, conditions, arrays, stacks, queues, and problem-solving logic.</p>
+          </article>
+          <article class="card">
+            <span class="project-label">Database Systems</span>
+            <h3>DBMS & SQL Practice</h3>
+            <p>Studied SQL queries, database normalization, ER diagrams, relationships, and fundamental database design concepts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-subtitle">Let's connect</p>
+        <div class="contact-box">
+          <div>
+            <h3>Have an opportunity or idea?</h3>
+            <p>Add your email and profile links below to make it easy for people to contact you.</p>
+          </div>
+          <div class="actions">
+            <a class="btn primary" href="mailto:your.email@example.com">Email Me</a>
+            <a class="btn secondary" href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn secondary" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Your Name · Built with HTML and CSS</div>
+  </footer>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
